@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Ashu ❤️</title>
+<style>
+body {
+  margin:0;
+  font-family:'Poppins', sans-serif;
+  background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  overflow:hidden;
+}
+
+.container {
+  text-align:center;
+}
+
+button {
+  padding:15px 30px;
+  border:none;
+  border-radius:30px;
+  background:#ff4f8b;
+  color:white;
+  font-size:18px;
+  cursor:pointer;
+  box-shadow:0 10px 20px rgba(0,0,0,0.2);
+  transition:0.3s;
+}
+button:hover { transform:scale(1.1); }
+
+.letter {
+  width:90%;
+  max-width:600px;
+  height:400px;
+  background:white;
+  color:#333;
+  border-radius:20px;
+  padding:20px;
+  overflow:auto;
+  display:none;
+  animation:openLetter 1s ease;
+}
+
+@keyframes openLetter {
+  from { transform:scale(0); opacity:0; }
+  to { transform:scale(1); opacity:1; }
+}
+
+h1 { color:white; }
+
+.hearts span {
+  position:absolute;
+  bottom:-20px;
+  animation:float 6s linear infinite;
+  font-size:20px;
+}
+
+@keyframes float {
+  from { transform:translateY(0); }
+  to { transform:translateY(-120vh); }
+}
+
+.glow {
+  animation:glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow:0 0 10px #fff; }
+  to { text-shadow:0 0 20px #ff4f8b; }
+}
+</style>
+</head>
+<body>
+
+<div class="hearts">
+<span style="left:10%">❤️</span>
+<span style="left:30%">💖</span>
+<span style="left:50%">💕</span>
+<span style="left:70%">💘</span>
+<span style="left:90%">❤️</span>
+</div>
+
+<div class="container">
+  <h1 class="glow">For My Lovely Ashu 💖</h1>
+  <button onclick="openLetter()">Open My Heart 💌</button>
+
+  <div class="letter" id="letter">
+    <h2>My Dear Ashu ❤️</h2>
+    <p>
+Dekho Ashu 💖 mujhe pta h ki aap kis chij ko face kr rhe ho 😔 and me totally agree krta hu 🤝
+
+Ab dekho me vese keh deta ki mujhe kya lena… but me apse yr Ashu itna connected ho chuka hu 🫂 ki apki baat kahi aur jana esa lagta h jaise kisi ne meri baat aage krdi ho 💔
+
+Aapko ese dekha nhi jata yrr 😢 me totally samajh rha hu aur me apke sath tabhi tha aur hamesha rahunga ❤️
+
+Tension mat lo Ashu 🌸 ye ups and downs har jagah hote h… ye bhi ek phase h ⏳ aur meri Bubu to itni strong h na 💪 usne itna sab face kra h… ye to uska 5% bhi nhi h 🥺✨
+
+Meri Bubu to best hai 💕 meri pyari si Ashu 🌷
+
+Haan me kabhi kabhi gussa kr deta hu 😤 lekin vo gussa aap par nahi hota… bas situation ka hota h 💭
+
+Aur jo me kaam keh rha tha na… vo ye sab banane ke liye hi tha 😌💻
+
+I am always with you babygurll 💞 me apni choti si Ashu ko kabhi akele nahi chhod sakta 🫂
+
+Mujhe aap me ek choti si hansti khelti bacchi dikhti h 👶💖 jo meri duniya h 🌍
+
+And remember… if the whole world is against you… then I am against the whole world for you ⚔️❤️
+
+I LOVE YOUUUU ASHUUUU 💗😘
+
+Ennnnaaa saara pyaar duduuuuu 🫶💞💖
+    </p>
+
+    <button onclick="showLove()">Click for Surprise ❤️</button>
+  </div>
+</div>
+
+<script>
+function openLetter(){
+  document.getElementById('letter').style.display='block';
+}
+
+function showLove(){
+  document.body.innerHTML = `
+  <div style="display:flex;flex-direction:column;justify-content:center;align-items:center;height:100vh;background:linear-gradient(135deg,#ff9a9e,#fad0c4);color:white;text-align:center;padding:20px;animation:fadeIn 2s;">
+    <h1 style="font-size:2.5rem;animation:pop 2s infinite alternate;">I Love You Ashu ❤️🥺</h1>
+    <p style="max-width:700px;font-size:1.2rem;line-height:1.8;">
+      Agar kabhi life me sab kuch against ho jaye na… 😔
+      sab log chhod de… duniya samajhna band kar de…
+      tab bhi ek insaan hamesha aapke saath khada milega… 🫂
+      
+      Woh hu me… sirf aapka ❤️
+      
+      Aap meri  💞
+      meri khushi ho… meri duniya ho 🌍
+      
+      Me hamesha yahi rahunga… har situation me… har mood me… har phase me… 🤝
+      
+      Bas ek hi baat yaad rakhna…
+      
+      "Aap kabhi akeli nahi ho… jab tak me hoon" ❤️
+      
+      I love youuu sooo muchhh Ashuuuuuu 💗😘
+    </p>
+      <img src="kiss.png" alt="cute" style="width:200px;margin-top:20px;border-radius:20px;box-shadow:0 0 20px rgba(255,255,255,0.6);animation:pop 2s infinite alternate;" />
+  </div>
+  `;
+}
+</script>
+
+</body>
+</html>
